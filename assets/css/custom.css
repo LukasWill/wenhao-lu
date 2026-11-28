@@ -392,6 +392,93 @@ main h3 {
   margin-top: 1.35rem;
 }
 
+/* ── News strip ───────────────────────────────────────────────────────── */
+
+.portfolio-news {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 1rem 2rem;
+  align-items: baseline;
+  padding-block: 2.25rem;
+}
+
+.portfolio-news__title {
+  margin: 0;
+  color: var(--portfolio-primary-dark);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.portfolio-news__list {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.portfolio-news__list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.85rem;
+}
+
+.portfolio-news__badge {
+  flex: none;
+  min-width: 5.5rem;
+  border-radius: 999px;
+  background: var(--portfolio-primary);
+  padding: 0.18rem 0.65rem;
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.portfolio-news__list p {
+  margin: 0;
+  color: var(--portfolio-ink);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.portfolio-news__list a {
+  margin-left: 0.35rem;
+  color: var(--portfolio-primary-dark);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.portfolio-news__list a:hover {
+  text-decoration: underline;
+}
+
+#news {
+  padding-block: 0;
+  background: var(--portfolio-surface);
+  border-bottom: 1px solid var(--portfolio-border);
+}
+
+@media (max-width: 720px) {
+  .portfolio-news {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .portfolio-news__list li {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+}
+
+html.dark .portfolio-news__badge {
+  background: #4f46e5;
+}
+
 /* ── Selected Work showcase ─────────────────────────────────────────────── */
 
 .showcase-features {

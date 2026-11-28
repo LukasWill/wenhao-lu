@@ -35,6 +35,17 @@ sections:
       spacing:
         padding: [0, 0, 0, 0]
 
+  - block: portfolio-news
+    id: news
+    content:
+      title: News
+      items:
+        - label: EACL 2027
+          text: '*RLVR Makes Agents Win More, but Not Necessarily Reason Better* was accepted to EACL 2027.'
+          url: publications/rlvr-agents-reasoning/
+        - label: Oral
+          text: I'll present the same paper as an oral at the NeurIPS 2026 Interpreting Agent Behavior workshop, one of 8 orals among 124 accepted papers.
+
   # Media-first case studies. Item schema: layouts/_partials/hbx/blocks/portfolio-showcase/block.html
   # and layouts/_partials/showcase/card.html. Videos live under static/, images under assets/.
   - block: portfolio-showcase
@@ -211,10 +222,6 @@ sections:
       links:
         - text: Email
           url: mailto:wenhao.lu@uni-hamburg.de
-        - text: GitHub
-          url: https://github.com/LukasWill
-        - text: Google Scholar
-          url: 'https://scholar.google.com/citations?user=YZt2J_YAAAAJ&hl=de&oi=ao'
         - text: Institutional profile
           url: https://www.inf.uni-hamburg.de/en/inst/ab/wtm/people/lu.html
 ---

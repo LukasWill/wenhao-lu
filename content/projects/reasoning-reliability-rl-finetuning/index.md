@@ -5,7 +5,7 @@ weight: 2
 summary: A multi-turn RL training and auditing stack for LLM/VLM agents, used to test whether agents that win more also reason better.
 featured: false
 project_aim: Find out whether RL from verifiable rewards improves an agent's reasoning or only its success rate.
-project_delivery: Multi-turn PPO/GRPO stack on veRL and Ray, a two-layer trace judge served via vLLM, nine environment integrations, and a NeurIPS 2026 workshop paper.
+project_delivery: Multi-turn PPO/GRPO stack on veRL and Ray, a two-layer trace judge served via vLLM, nine environment integrations, and a paper accepted to EACL 2027 (oral at the NeurIPS 2026 IAB workshop).
 project_links:
   - label: Code
     url: https://github.com/LukasWill/tracerigor

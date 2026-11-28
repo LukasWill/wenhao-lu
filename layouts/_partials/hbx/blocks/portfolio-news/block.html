@@ -1,0 +1,17 @@
+{{/* Short highlight strip under the hero. Items: label (badge), text (markdown), optional url. */}}
+{{ $content := .wcBlock.content }}
+
+<div class="portfolio-section portfolio-news">
+  {{ with $content.title }}<h2 class="portfolio-news__title">{{ . }}</h2>{{ end }}
+  <ul class="portfolio-news__list">
+    {{ range $content.items }}
+      <li>
+        {{ with .label }}<span class="portfolio-news__badge">{{ . }}</span>{{ end }}
+        <p>
+          {{ .text | markdownify }}
+          {{ with .url }}<a href="{{ partial "showcase/link-url" . | safeURL }}">{{ $.wcBlock.content.link_text | default "Paper" }} <span aria-hidden="true">→</span></a>{{ end }}
+        </p>
+      </li>
+    {{ end }}
+  </ul>
+</div>
